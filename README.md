@@ -14,7 +14,7 @@ The website features a dark-themed design with a homepage, skills section, proje
 
 ## 🌐 Live Demo
 
-🔗 [View Live Site](https://suhailcanopus.github.io/saiket-internship-fullstack/Task1-Portfolio/)
+🔗 [View Live Site](https://portfolio-web26.netlify.app/)
 
 ---
 
